@@ -1,0 +1,15 @@
+{
+  "filename": "1596467116978_jpg.rf.1ca2aabedc4a4ff44a2a497232b39cde.jpg",
+  "detections": [
+    {
+      "label": "glove_hand",
+      "confidence": 0.93,
+      "bbox": [
+        1,
+        0,
+        635,
+        498
+      ]
+    }
+  ]
+}
